@@ -1,0 +1,371 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="تمر محشي - تمور فاخرة محشوة بأجود المكسرات والشوكولاتة. تجربة ذواقة استثنائية." />
+  <title>تمر محشي · Tamar & Nuts — تمور فاخرة</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Cairo:wght@200;300;400;600;700;900&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== Loader ===================== -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__logoWrap">
+        <svg class="loader__mark" viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="1" opacity=".25"/>
+          <circle class="loader__arc" cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="1"/>
+        </svg>
+        <img class="loader__logo" src="assets/images/logo.png" alt="" onerror="this.style.display='none'">
+      </div>
+      <div class="loader__brand">
+        <span class="ar">تمر محشي</span>
+        <span class="en">Tamar &amp; Nuts</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== Custom Cursor ===================== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ===================== Top Navigation ===================== -->
+  <header class="nav" id="nav">
+    <div class="nav__brand">
+      <div class="nav__logo">
+        <!-- ضع اللوجو في: assets/images/logo.png -->
+        <img src="assets/images/logo.png" alt="تمر محشي" onerror="this.style.display='none'">
+      </div>
+      <div class="nav__title">
+        <span class="ar">تمر محشي</span>
+        <span class="en">Tamar &amp; Nuts</span>
+      </div>
+    </div>
+
+    <nav class="nav__links">
+      <a href="#story" data-cursor="link">الحكاية</a>
+      <a href="#collection" data-cursor="link">فلسفتنا</a>
+      <a href="#cinema" data-cursor="link">المذاق</a>
+      <a href="#contact" data-cursor="link">الطلب</a>
+    </nav>
+
+    <a href="#contact" class="nav__cta" data-cursor="cta">
+      <span>اطلب الآن</span>
+      <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M14 5l7 7-7 7v-4H3v-6h11z"/></svg>
+    </a>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" data-parallax="0.25">
+      <!-- Decorative pattern -->
+      <svg class="hero__pattern" viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#e9c46a" stop-opacity=".18"/>
+            <stop offset="60%" stop-color="#e9c46a" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="800" height="800" fill="url(#halo)"/>
+      </svg>
+    </div>
+
+    <!-- Big arabic word as background -->
+    <div class="hero__megaword" aria-hidden="true" data-parallax="0.05">تمر</div>
+
+    <div class="hero__inner">
+      <div class="hero__eyebrow" data-reveal>
+        <span class="line"></span>
+        <span>PREMIUM STUFFED DATES · صناعة يدوية</span>
+        <span class="line"></span>
+      </div>
+
+      <h1 class="hero__title" data-reveal>
+        <span class="word">حبّة</span>
+        <span class="word italic">تمر</span>
+        <span class="word">،</span>
+        <span class="word">تروي</span>
+        <span class="word italic">حكاية</span>
+        <span class="word">قصر.</span>
+      </h1>
+
+      <p class="hero__sub" data-reveal>
+        تمور منتقاة بعناية، محشوّة بأجود المكسرات والشوكولاتة البلجيكية،
+        تُقدَّم في علبٍ فاخرة تليق بأرقى المجالس.
+      </p>
+
+      <div class="hero__actions" data-reveal>
+        <a href="#collection" class="btn btn--gold" data-cursor="cta">
+          <span>تعرّف علينا</span>
+          <i></i>
+        </a>
+        <a href="#cinema" class="btn btn--ghost" data-cursor="link">
+          شاهد التجربة
+          <svg viewBox="0 0 24 24" width="14" height="14"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+        </a>
+      </div>
+
+      <div class="hero__meta">
+        <div class="meta">
+          <span class="num">12+</span>
+          <span class="lbl">نكهة استثنائية</span>
+        </div>
+        <div class="meta">
+          <span class="num">100%</span>
+          <span class="lbl">صناعة يدوية</span>
+        </div>
+        <div class="meta">
+          <span class="num">24h</span>
+          <span class="lbl">طازج للتوصيل</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#story" class="hero__scroll" data-cursor="link" aria-label="مرر للأسفل">
+      <span>SCROLL</span>
+      <span class="hero__scrollLine"></span>
+    </a>
+  </section>
+
+  <!-- ===================== Marquee ===================== -->
+  <div class="marquee" aria-hidden="true">
+
+  </div>
+
+  <!-- ===================== STORY ===================== -->
+  <section class="story" id="story">
+    <div class="story__grid">
+      <div class="story__visual" data-reveal>
+        <!-- ضع هنا صورة عمودية فاخرة: assets/images/story.png -->
+        <div class="story__img" style="background-image:url('assets/images/story.png')">
+          <span class="placeholder">ضع صورة عمودية هنا<br><code>assets/images/story.png</code></span>
+        </div>
+        <div class="story__badge">
+          <span>EST.</span>
+          <strong>2026</strong>
+        </div>
+      </div>
+
+      <div class="story__text">
+        <span class="kicker" data-reveal>— الحكاية</span>
+        <h2 class="h2" data-reveal>
+          من <em>قلب الواحة</em><br>
+          إلى موائد <em>الذوّاقة</em>.
+        </h2>
+        <p data-reveal>
+          ننتقي تمورنا حبّةً حبّة من أعرق المزارع، ونحشوها بصبرٍ يدوي
+          بمكسرات مختارة وشوكولاتة بلجيكية فاخرة. كل علبة هي قطعة فنّ
+          صالحة للأكل، مصنوعة بشغفٍ يليق بضيوفك.
+        </p>
+        <ul class="story__list" data-reveal>
+          <li><span>01</span> انتقاء يدوي للتمر الفاخر</li>
+          <li><span>02</span> مكسرات محمّصة طازجة</li>
+          <li><span>03</span> تغليف فاخر بأيدي حرفيين</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Philosophy / Pillars ===================== -->
+  <section class="pillars" id="collection">
+    <div class="pillars__head">
+      <span class="kicker" data-reveal>— فلسفتنا</span>
+      <h2 class="h2" data-reveal>ليس مجرّد تمرٍ… <em>بل لحظة</em>.</h2>
+      <p data-reveal>
+        في كلّ حبّةٍ تقدّمها يدُنا، يجتمع صبرُ الحرفيّ، ودفءُ المجالس،
+        وكرمُ الضيافة العربية الأصيلة. نُعدّها لتكون أنيقةً كالحديث الراقي،
+        وغنيّةً كلحظة لقاءٍ لا يُنسى.
+      </p>
+    </div>
+
+    <div class="pillars__grid">
+
+      <article class="pillar" data-reveal>
+        <div class="pillar__num">٠١</div>
+        <div class="pillar__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M24 6c-6 6-10 12-10 18a10 10 0 0020 0c0-6-4-12-10-18zM24 30v12M18 42h12"/></svg>
+        </div>
+        <h3>انتقاءٌ بصبر</h3>
+        <p>تمورٌ تُختار حبّةً حبّة من أعرق الواحات، لا تمرّ علينا قطعةٌ دون عين الذوّاق.</p>
+      </article>
+
+      <article class="pillar pillar--gold" data-reveal>
+        <div class="pillar__num">٠٢</div>
+        <div class="pillar__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M24 4l4 8 9 1-6.5 6.5L32 28l-8-4-8 4 1.5-8.5L11 13l9-1zM10 38h28M14 44h20"/></svg>
+        </div>
+        <h3>حرفةٌ يدوية</h3>
+        <p>أيدٍ ماهرةٌ تحشو، تُغلّف، وتُزيّن — كأنّها تُهدي قطعةً من الفن لا حبّةً من التمر.</p>
+      </article>
+
+      <article class="pillar" data-reveal>
+        <div class="pillar__num">٠٣</div>
+        <div class="pillar__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M24 8a8 8 0 00-8 8c0 4 8 16 8 16s8-12 8-16a8 8 0 00-8-8zM8 40h32M12 44h24"/></svg>
+        </div>
+        <h3>طزاجةٌ يومية</h3>
+        <p>نُحضّر طلبك بتاريخه، لتصلك بنفس النكهة التي خرجت بها من بين أيدينا.</p>
+      </article>
+
+      <article class="pillar pillar--gold" data-reveal>
+        <div class="pillar__num">٠٤</div>
+        <div class="pillar__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M10 18h28v22H10zM10 18l14-10 14 10M18 28h12M18 34h12"/></svg>
+        </div>
+        <h3>تغليفٌ يليق</h3>
+        <p>علبٌ فاخرة، بطاقاتٌ مكتوبة بخطّ راقٍ، وتفاصيلُ تجعل هديّتك حديث المجلس.</p>
+      </article>
+
+    </div>
+
+    <!-- Inspirational quote band -->
+    <div class="pillars__band" data-reveal>
+      <div class="pillars__bandInner">
+        <span class="orn">✦</span>
+        <p>
+          «حين تُهدي تمراً من <em>تمر محشي</em>،<br>
+          فأنت تُهدي ذوقاً، وكرماً، وحكاية.»
+        </p>
+        <span class="orn">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Cinema / Video section ===================== -->
+  <section class="cinema" id="cinema">
+    <div class="cinema__title">
+      <span class="kicker" data-reveal>— التجربة</span>
+      <h2 class="h2" data-reveal>مذاقٌ <em>يُشاهَد</em> قبل أن يُتذوَّق.</h2>
+    </div>
+
+    <div class="cinema__stage" data-reveal>
+      <video
+        class="cinema__video"
+        id="cinemaVideo"
+        playsinline
+        muted
+        loop
+        preload="metadata"
+        poster="assets/images/video-poster.png">
+        <!-- ضع الفيديو الخاص بك هنا -->
+        <source src="assets/videos/showreel.mp4" type="video/mp4">
+      </video>
+
+      <div class="cinema__overlay" id="cinemaOverlay">
+        <button class="cinema__play" id="cinemaPlay" aria-label="تشغيل الفيديو" data-cursor="play">
+          <svg viewBox="0 0 60 60" width="60" height="60">
+            <circle cx="30" cy="30" r="29" fill="none" stroke="currentColor" stroke-width="1"/>
+            <path d="M24 18 L44 30 L24 42 Z" fill="currentColor"/>
+          </svg>
+          <span>PLAY</span>
+        </button>
+        <p class="cinema__placeholder">
+
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Gallery mosaic (non-grid) ===================== -->
+  <section class="mosaic">
+    <div class="mosaic__head">
+      <span class="kicker" data-reveal>— لقطات</span>
+      <h2 class="h2" data-reveal>تفاصيل <em>تُحبّ</em>.</h2>
+    </div>
+
+    <div class="mosaic__wrap">
+      <div class="mosaic__item mosaic__item--a" data-parallax="0.08">
+        <div class="ph" style="background-image:url('assets/images/g1.png')"><span></span></div>
+      </div>
+      <div class="mosaic__item mosaic__item--b" data-parallax="0.18">
+        <div class="ph" style="background-image:url('assets/images/g2.png')"><span></span></div>
+      </div>
+      <div class="mosaic__item mosaic__item--c" data-parallax="0.12">
+        <div class="ph" style="background-image:url('assets/images/g3.png')"><span></span></div>
+      </div>
+      <div class="mosaic__item mosaic__item--d" data-parallax="0.22">
+        <div class="ph" style="background-image:url('assets/images/g4.png')"><span></span></div>
+      </div>
+      <div class="mosaic__item mosaic__item--e" data-parallax="0.06">
+        <div class="ph" style="background-image:url('assets/images/g5.png')"><span></span></div>
+      </div>
+
+      <blockquote class="mosaic__quote" data-reveal>
+        <span class="q">”</span>
+        <p>تمرٌ ليس كأيِّ تمر… تجربةٌ من القصور.</p>
+        <cite>— ضيف ذوّاق</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ===================== CTA / Contact ===================== -->
+  <section class="cta" id="contact">
+    <div class="cta__bg" aria-hidden="true"></div>
+    <div class="cta__inner">
+      <span class="kicker" data-reveal>— اطلب تجربتك</span>
+      <h2 class="h2 cta__title" data-reveal>
+        جاهزون <em>لخدمتك</em><br> على الواتساب مباشرة.
+      </h2>
+      <p data-reveal>اضغط الزر، أخبرنا بالكميات والمناسبة، ودعنا نُعدّ لك علبة تليق بك.</p>
+
+      <a id="waBtn" class="wa" href="#" target="_blank" rel="noopener" data-cursor="cta" data-reveal>
+        <span class="wa__icon">
+          <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+            <path fill="currentColor" d="M19.1 17.6c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6 0-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.4.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/>
+            <path fill="currentColor" d="M27.3 4.7C24.3 1.7 20.3 0 16 0 7.2 0 0 7.2 0 16c0 2.8.7 5.6 2.1 8L0 32l8.2-2.1C10.6 31.3 13.3 32 16 32c8.8 0 16-7.2 16-16 0-4.3-1.7-8.3-4.7-11.3zM16 29.3c-2.4 0-4.8-.6-6.8-1.9l-.5-.3-4.9 1.3 1.3-4.8-.3-.5C3.4 21 2.7 18.5 2.7 16 2.7 8.7 8.7 2.7 16 2.7c3.6 0 6.9 1.4 9.4 3.9 2.5 2.5 3.9 5.9 3.9 9.4 0 7.3-6 13.3-13.3 13.3z"/>
+          </svg>
+        </span>
+        <span class="wa__text">
+          <span class="wa__small">اطلب عبر</span>
+          <strong>واتساب · WhatsApp</strong>
+        </span>
+        <span class="wa__arrow">→</span>
+      </a>
+
+      <div class="cta__notes" data-reveal>
+        <div><strong>التوصيل</strong><span>خلال 24 ساعة داخل ابها وخميس مشيط</span></div>
+        <div><strong>الدفع</strong><span>تحويل / مدى / كاش عند الاستلام</span></div>
+        <div><strong>الهدايا</strong><span>تغليف فاخر + بطاقة بإسم المُهدى إليه</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="foot">
+    <div class="foot__left">
+      <div class="foot__brand">
+        <img class="foot__logo" src="assets/images/logo.png" alt="" onerror="this.style.display='none'">
+        <div class="foot__brandText">
+          <span class="ar">تمر محشي</span>
+          <span class="en">Tamar &amp; Nuts · Premium Stuffed Dates</span>
+        </div>
+      </div>
+      <p>صنعةٌ يدوية، وذوقٌ لا يُساوَم.</p>
+    </div>
+    <div class="foot__right">
+      <a href="https://www.tiktok.com/@chees_et" target="_blank" rel="noopener" data-cursor="link">TikTok · @chees_et</a>
+      <a href="https://www.snapchat.com/add/cheesedates" target="_blank" rel="noopener" data-cursor="link">Snapchat · cheesedates</a>
+      <a id="waFootBtn" href="#" data-cursor="link" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <div class="foot__bottom">
+      <span>© <span id="year"></span> تمر محشي — جميع الحقوق محفوظة.</span>
+    </div>
+  </footer>
+
+  <!-- Floating WA Button -->
+  <a id="waFloat" href="#" target="_blank" rel="noopener" class="wa-float" aria-label="واتساب" data-cursor="cta">
+    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+      <path fill="currentColor" d="M19.1 17.6c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6 0-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.4.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/>
+      <path fill="currentColor" d="M27.3 4.7C24.3 1.7 20.3 0 16 0 7.2 0 0 7.2 0 16c0 2.8.7 5.6 2.1 8L0 32l8.2-2.1C10.6 31.3 13.3 32 16 32c8.8 0 16-7.2 16-16 0-4.3-1.7-8.3-4.7-11.3zM16 29.3c-2.4 0-4.8-.6-6.8-1.9l-.5-.3-4.9 1.3 1.3-4.8-.3-.5C3.4 21 2.7 18.5 2.7 16 2.7 8.7 8.7 2.7 16 2.7c3.6 0 6.9 1.4 9.4 3.9 2.5 2.5 3.9 5.9 3.9 9.4 0 7.3-6 13.3-13.3 13.3z"/>
+    </svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
